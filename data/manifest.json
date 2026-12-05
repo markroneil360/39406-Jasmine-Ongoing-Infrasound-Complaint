@@ -1,7 +1,7 @@
 {
   "station": "AM.R19BB.00",
   "method": "detroit-welch-8s-50pct-mean-band-v2",
-  "generated_utc": "2026-12-04T12:08:53.059624Z",
+  "generated_utc": "2026-12-05T12:09:19.390026Z",
   "numpy_version": "1.26.4",
   "scipy_version": "1.14.1",
   "files": {
@@ -12,7 +12,7 @@
     "observations.csv": "0fe20ce30a5225ce86b99e1424904e8c08c3eb6592ed3a288af43a5827b2b712",
     "reference-audit.json": "50e049d1b7503d110f9ef54c8c7fc42817906e9e03b02ab4eaec3400a207a282",
     "sources.json": "c067ac304b8e325378c4a4ebb34fe9b67f99fea63826ba518e8ee448e7dd6955",
-    "status.json": "3dc72ff1645de94cb8fab08629a0ed342a4a1d294d547f912c7626715ae8e0e7",
-    "summary.json": "a4a7fcc00d76964c422e075d02ada1e36e4f69b39fcaa6635476f5c4c84ea18f"
+    "status.json": "b35659e0e0952b428a2b6c72c295023352aa6b740a8a72eb18a03bc365831767",
+    "summary.json": "5bf4c40c0ceafe4713e42146e709a3b4b69ac5d5f97a1ef5c5e978653b6caa5f"
   }
 }
